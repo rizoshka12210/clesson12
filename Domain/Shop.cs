@@ -1,0 +1,26 @@
+using System;
+
+namespace lesson_12.Domain;
+
+public class Shop
+{
+    public List<Product> Products = new List<Product>();
+
+    public void AddProduct(Product product)
+    {
+        Products.Add(product);
+    }
+
+    public void RemoveProduct(Product product)
+    {
+        Products.Remove(product);
+    }
+
+    public void PrintProductList()
+    {
+        foreach (Product p in Products)
+        {
+            p.PrintInfo();
+        }
+    }
+}
